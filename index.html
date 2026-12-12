@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" data-theme="ink">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design × AI Weekly</title>
+<script>
+  try {
+    if (localStorage.getItem('digest-theme') === 'paper') document.documentElement.dataset.theme = 'paper';
+  } catch {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=footserif-sm4-flat-ico-min-grid-cols-noarrow-wrap-tm5-oneline-nopick-nobar-tint-dk-frame-2-3-navfill">
+<script>
+/* ?embed：嵌在别的页面的卡片里时用。页面自己不滚动（滚轮交还给外面的页面），点任何地方在新标签页打开完整站 */
+if (/[?&]embed\b/.test(location.search)) {
+  document.documentElement.style.overflow = 'hidden';
+  addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); window.open('https://scatlettwxh-ai.github.io/design-ai-weekly/', '_blank', 'noopener'); }, true);
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<header class="top">
+  <div class="top-in">
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-nav="week" data-i18n="nav.week">Weekly Digest</a>
+      <a href="#/library" data-nav="library" data-i18n="nav.library">Library</a>
+      <a href="#/map" data-nav="map" data-i18n="nav.map">Mind map</a>
+    </nav>
+    <a class="logo" href="#/">Design <span class="logo-mark">×</span> AI</a>
+    <div class="top-right">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="zh">中文</button>
+      </div>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Light mode" aria-pressed="false"></button>
+    </div>
+  </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<template id="article-search">
+  <div class="search" role="search">
+    <span class="search-icon" aria-hidden="true"></span>
+    <input type="search" autocomplete="off" spellcheck="false">
+    <div class="results" hidden></div>
+  </div>
+</template>
+<footer class="foot">
+  <a class="logo" href="#/">Design <span class="logo-mark">×</span> AI</a>
+  <span class="foot-links"><a href="#/sources" data-i18n="foot.sources">Source list</a></span>
+</footer>
+<script src="topic-icons.js?v=instr"></script>
+<script src="app.js?v=fitsearch-nointro-flat-ico-grid-tm5-railleft-nogo-nopick"></script>
+</body>
+</html>
